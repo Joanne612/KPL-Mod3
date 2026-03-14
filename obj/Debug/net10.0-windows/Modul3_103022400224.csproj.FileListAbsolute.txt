@@ -1,0 +1,16 @@
+D:\SE Telkom University\Sems 4\LAB KPL\Modul3_103022400224\bin\Debug\net10.0-windows\Modul3_103022400224.exe
+D:\SE Telkom University\Sems 4\LAB KPL\Modul3_103022400224\bin\Debug\net10.0-windows\Modul3_103022400224.deps.json
+D:\SE Telkom University\Sems 4\LAB KPL\Modul3_103022400224\bin\Debug\net10.0-windows\Modul3_103022400224.runtimeconfig.json
+D:\SE Telkom University\Sems 4\LAB KPL\Modul3_103022400224\bin\Debug\net10.0-windows\Modul3_103022400224.dll
+D:\SE Telkom University\Sems 4\LAB KPL\Modul3_103022400224\bin\Debug\net10.0-windows\Modul3_103022400224.pdb
+D:\SE Telkom University\Sems 4\LAB KPL\Modul3_103022400224\obj\Debug\net10.0-windows\Modul3_103022400224.Form1.resources
+D:\SE Telkom University\Sems 4\LAB KPL\Modul3_103022400224\obj\Debug\net10.0-windows\Modul3_103022400224.csproj.GenerateResource.cache
+D:\SE Telkom University\Sems 4\LAB KPL\Modul3_103022400224\obj\Debug\net10.0-windows\Modul3_103022400224.GeneratedMSBuildEditorConfig.editorconfig
+D:\SE Telkom University\Sems 4\LAB KPL\Modul3_103022400224\obj\Debug\net10.0-windows\Modul3_103022400224.AssemblyInfoInputs.cache
+D:\SE Telkom University\Sems 4\LAB KPL\Modul3_103022400224\obj\Debug\net10.0-windows\Modul3_103022400224.AssemblyInfo.cs
+D:\SE Telkom University\Sems 4\LAB KPL\Modul3_103022400224\obj\Debug\net10.0-windows\Modul3_103022400224.csproj.CoreCompileInputs.cache
+D:\SE Telkom University\Sems 4\LAB KPL\Modul3_103022400224\obj\Debug\net10.0-windows\Modul3_103022400224.dll
+D:\SE Telkom University\Sems 4\LAB KPL\Modul3_103022400224\obj\Debug\net10.0-windows\refint\Modul3_103022400224.dll
+D:\SE Telkom University\Sems 4\LAB KPL\Modul3_103022400224\obj\Debug\net10.0-windows\Modul3_103022400224.pdb
+D:\SE Telkom University\Sems 4\LAB KPL\Modul3_103022400224\obj\Debug\net10.0-windows\Modul3_103022400224.genruntimeconfig.cache
+D:\SE Telkom University\Sems 4\LAB KPL\Modul3_103022400224\obj\Debug\net10.0-windows\ref\Modul3_103022400224.dll
